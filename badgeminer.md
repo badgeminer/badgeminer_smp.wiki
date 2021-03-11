@@ -1,0 +1,1 @@
+<img alt="Twitch Status" src="https://img.shields.io/twitch/status/badgeminer2streams?style=plastic">
