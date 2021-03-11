@@ -7,7 +7,7 @@
   </tr>
   <tr>
     <td>alive</td>
-    <td>3</td>
+    <td>???</td>
     <td>???</td>
     <td>badgeminer</td>
   </tr>
