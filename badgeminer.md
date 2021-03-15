@@ -1,3 +1,4 @@
 <img alt="Twitch Status" src="https://img.shields.io/twitch/status/badgeminer2streams?style=plastic">
 <img alt="Twitch Status" src="https://img.shields.io/badge/dynamic/json?color=red&label=lives&query=%24.lives&url=https%3A%2F%2Fraw.githubusercontent.com%2Fbadgeminer%2Fbadgeminer_smp%2Fmain%2Fbadges%2Fmembers%2Fbadge.json
 ">
+<img alt="Twitch Status" src="https://img.shields.io/badge/dynamic/json?color=green&label=group&query=%24.group&url=https%3A%2F%2Fraw.githubusercontent.com%2Fbadgeminer%2Fbadgeminer_smp%2Fmain%2Fbadges%2Fmembers%2Fbadge.json">
